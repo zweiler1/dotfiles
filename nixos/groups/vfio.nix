@@ -130,7 +130,7 @@
           echo "Integrated mode: leaving all GPU drivers unchanged."
           exit 0
           ;;
-        0:1)
+        1:0)
           echo "Hybrid mode: leaving all GPU drivers unchanged."
           exit 0
           ;;
