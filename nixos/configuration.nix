@@ -46,6 +46,27 @@ in
     kernelModules = [ "ryzen_smu" ];
 
     extraModulePackages = [ ryzen-smu ];
+
+    supportedFilesystems = [ "nfs" ];
+  };
+
+  fileSystems = {
+    "/home/zweiler1/NFS" = {
+      device = "192.168.0.3:/srv";
+      fsType = "nfs";
+      options = [
+        "noauto"
+        "x-systemd.automount"
+        "x-systemd.mount-timeout=10"
+        "x-systemd-idle-timeout=1min"
+        "soft"
+        "timeo=50"
+        "retrans=3"
+        "_netdev"
+        "nofail"
+        "users"
+      ];
+    };
   };
 
   nix.settings.experimental-features = [
