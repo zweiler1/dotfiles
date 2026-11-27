@@ -12,6 +12,8 @@
     tree
     bat
     tldr
+    cloc
+    lldb
 
     neovim
     gcc
@@ -32,5 +34,8 @@
     virtio-win
     spice-gtk
     dnsmasq
+
+    # Xbox Dev
+    filezilla
   ];
 }
