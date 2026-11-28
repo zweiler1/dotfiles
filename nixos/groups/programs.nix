@@ -30,6 +30,7 @@
       enableSSHSupport = true;
     };
 
+    kdeconnect.enable = true;
     git.enable = true;
     virt-manager.enable = true;
     fish = {
