@@ -51,5 +51,11 @@
 
     # Pretend /usr/bin exists and is filled with good stuff
     envfs.enable = true;
+
+    qbittorrent = {
+      enable = true;
+      # Default is 8080 but I use that port for the local build of the Flint Wiki
+      webuiPort = 8081;
+    };
   };
 }

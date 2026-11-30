@@ -14,6 +14,9 @@
     tldr
     cloc
     lldb
+    qbittorrent
+    discord-ptb
+    wineWow64Packages.stable
 
     neovim
     gcc
