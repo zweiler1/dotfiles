@@ -45,7 +45,8 @@
         mount-nfs = "sudo mount -t nfs zweilerserver.ddns.net:/srv /NFS";
         ij = "env LC_ALL=\"de_AT.UTF-8\" intellij-idea-ultimate-edition";
 
-        nix-clean = "sudo nix-collect-garbage -d && sudo /run/current-system/bin/switch-to-configuration boot";
+        # Keeps the last 5 generation alive
+        nix-clean = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations +5 && sudo nix-collect-garbage && sudo /run/current-system/bin/switch-to-configuration boot";
         nix-rebuild = "sudo nixos-rebuild switch --flake ~/dotfiles/nixos#nixos";
         nix-upd = "sudo nixos-rebuild switch --flake ~/dotfiles/nixos#nixos --upgrade";
         nix-upg = "sudo nixos-rebuild switch --flake ~/dotfiles/nixos#nixos --upgrade-all";
